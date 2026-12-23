@@ -6,8 +6,8 @@ verify_ssl = true
 [dev-packages]
 
 [packages]
-django = "*"
-django-mptt = "*"
+django = "~=5.2.20"
+django-mptt = "~=0.18.0"
 
 [requires]
-python_version = "3.8"
+python_version = "3.13"
