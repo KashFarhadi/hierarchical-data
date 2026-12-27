@@ -119,3 +119,9 @@ dmypy.json
 .vscode/
 
 # End of https://www.gitignore.io/api/django
+
+# Local Django database
+/db.sqlite3
+/db.sqlite3-journal
+/db.sqlite3-wal
+/db.sqlite3-shm
